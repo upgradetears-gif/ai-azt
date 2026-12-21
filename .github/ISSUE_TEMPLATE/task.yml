@@ -1,0 +1,93 @@
+name: 작업 이슈 (EOS)
+description: EOS 작업을 GitHub 이슈로 등록할 때 사용합니다. 원장은 Notion이며 이슈는 작업 상태 추적용입니다.
+title: "[부서] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        고정 ID와 승인 등급을 먼저 적습니다. 비밀 정보·개인정보·토큰은 적지 마세요.
+  - type: input
+    id: task_id
+    attributes:
+      label: 고정 ID
+      description: Notion 원장과 같은 고정 ID
+      placeholder: "예: AI-AZT-001"
+    validations:
+      required: true
+  - type: dropdown
+    id: department
+    attributes:
+      label: 부서
+      options:
+        - 공통
+        - 고객관리부
+        - 기획·제안부
+        - 설계부
+        - 견적·자재부
+        - 경영지원부
+        - 구매·발주부
+        - 현장·시공부
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: 우선순위
+      options:
+        - P0 (중대 안전·법적 위험)
+        - P1 (임박·중대 손실·비가역)
+        - P2 (중요 전문)
+        - P3 (일반)
+        - P4 (여유)
+    validations:
+      required: true
+  - type: dropdown
+    id: approval
+    attributes:
+      label: 승인 등급
+      description: 판단 기준은 docs/approval-matrix.md
+      options:
+        - A0 조회·분석
+        - A1 검수·초안
+        - A2 브랜치·커밋·PR
+        - A3 설정·권한·머지 (대표 개별 승인)
+        - A4 외부 실행 (대표 건별 승인)
+        - A5 법적·기술 인증·현장 안전 (책임자만)
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: 목표
+      description: 한 문장으로 적습니다.
+      placeholder: "무엇을 어디까지"
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 수용 기준
+      description: 관찰 가능한 결과로 적습니다.
+      placeholder: |
+        - [ ] 예: python3 scripts/audit_agents.py exit 0
+        - [ ] 예: PR 생성 (머지 없음)
+    validations:
+      required: true
+  - type: input
+    id: verify
+    attributes:
+      label: 검증 명령
+      description: 실제로 실행할 검증 명령
+      placeholder: "python3 scripts/audit_agents.py"
+  - type: input
+    id: owner
+    attributes:
+      label: 담당 / 다음 행동
+      description: 담당 에이전트 또는 사람과 다음 단일 행동
+    validations:
+      required: true
+  - type: input
+    id: due
+    attributes:
+      label: 기한
+      placeholder: "YYYY-MM-DD HH:MM (KST)"
