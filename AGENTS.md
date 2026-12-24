@@ -26,6 +26,7 @@ EOS v2.1 전문(7개 부서·우선순위·업무 단계 G0~G7 등)은 Notion �
 | PR·변경분 검수 | `.agents/skills/pr-review/SKILL.md`, `templates/review-report.md` |
 | CI 실패 원인 확인·수정 | `.agents/skills/gh-fix-ci/SKILL.md` |
 | 인계·보고 | `templates/handoff.md`, `.agents/skills/eos-report/SKILL.md` |
+| 에이전트 간 작업 인계 (Antigravity·Codex·Pickle) | `docs/agent-handoff.md` |
 | 승인 등급 판단 | `docs/approval-matrix.md` |
 | 결정 기록 | `docs/decisions/000-template.md` |
 
@@ -35,7 +36,7 @@ EOS v2.1 전문(7개 부서·우선순위·업무 단계 G0~G7 등)은 Notion �
 - `templates/` 브리프·핸드오프·검수 보고 계약
 - `.github/` PR·이슈 템플릿, CODEOWNERS, `workflows/audit.yml` CI
 - `scripts/audit_agents.py` 규칙 문서 자동 감사
-- `docs/` 승인 등급표, 결정 기록(ADR)
+- `docs/` 승인 등급표, 결정 기록(ADR), 에이전트 인계 규칙(`agent-handoff.md`)
 
 ## Code Review Rules
 - 리뷰는 `templates/review-report.md` 형식으로 쓴다. 결론(PASS / CHANGES_REQUESTED / BLOCKED)을 먼저 적는다.
