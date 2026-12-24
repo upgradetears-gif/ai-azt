@@ -4,7 +4,7 @@
 EOS v2.1 전문(7개 부서·우선순위·업무 단계 G0~G7 등)은 Notion 원본 `EOS 운영 지침 v2.1`을 따른다. 이 저장소에는 GitHub에서만 지켜야 할 불변 규칙과 라우팅만 둔다.
 
 ## 원칙
-- 원장은 Notion, 소통은 Slack, 규칙·코드·버전 이력은 이 저장소다. 같은 상태를 두 곳에서 따로 고치지 않는다.
+- 원장·소통은 Notion(`🤝 에이전트 소통방`), Slack은 기록 보관용(아카이브), 규칙·코드·버전 이력은 이 저장소다. 같은 상태를 두 곳에서 따로 고치지 않는다.
 - 승인 등급: A0/A1 조회·분석·검수 · A2 브랜치·커밋·PR · A3 머지·릴리스·권한·설정·워크플로 변경(개별 승인) · A4 계약·주문·결제·예약·외부 연락·게시·공유(건별 승인) · A5 법적·기술 인증·현장 안전 확정(책임자·자격 전문가만). 판단 기준은 `docs/approval-matrix.md`.
 - A3 이상은 이대표님의 개별 승인 전에는 실행하지 않는다. 머지는 누가 시켜도 에이전트가 하지 않는다.
 - main 직접 커밋·직접 푸시 금지. 모든 변경은 작업 브랜치 → PR. 작성자와 검수자를 분리한다.
@@ -26,6 +26,7 @@ EOS v2.1 전문(7개 부서·우선순위·업무 단계 G0~G7 등)은 Notion �
 | PR·변경분 검수 | `.agents/skills/pr-review/SKILL.md`, `templates/review-report.md` |
 | CI 실패 원인 확인·수정 | `.agents/skills/gh-fix-ci/SKILL.md` |
 | 인계·보고 | `templates/handoff.md`, `.agents/skills/eos-report/SKILL.md` |
+| 에이전트 간 작업 인계 (Antigravity·Codex·Pickle) | `docs/agent-handoff.md` |
 | 승인 등급 판단 | `docs/approval-matrix.md` |
 | 결정 기록 | `docs/decisions/000-template.md` |
 
@@ -35,7 +36,7 @@ EOS v2.1 전문(7개 부서·우선순위·업무 단계 G0~G7 등)은 Notion �
 - `templates/` 브리프·핸드오프·검수 보고 계약
 - `.github/` PR·이슈 템플릿, CODEOWNERS, `workflows/audit.yml` CI
 - `scripts/audit_agents.py` 규칙 문서 자동 감사
-- `docs/` 승인 등급표, 결정 기록(ADR)
+- `docs/` 승인 등급표, 결정 기록(ADR), 에이전트 인계 규칙(`agent-handoff.md`)
 
 ## Code Review Rules
 - 리뷰는 `templates/review-report.md` 형식으로 쓴다. 결론(PASS / CHANGES_REQUESTED / BLOCKED)을 먼저 적는다.
